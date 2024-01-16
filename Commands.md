@@ -1,5 +1,3 @@
-# Commands
-
 Defect Writer operates by executing a sequence of commands defined in the ``TASK`` file.
 
 ## Variable Commands
