@@ -8,6 +8,8 @@ Defect Writer operates by executing a sequence of commands defined in the ``TASK
 
 `MAX_VACANCIES <N>` - generate only the first `<N>` vacancies when finding all possible vacancies.
 
+`MAX_VACANCY_NUMBER <N>` - consider only the first `<N>` atoms in the cell for generating vacancies when finding all possible vacancies.
+
 `MAX_ATOMS <N>` - sets the maximum size of the supercell when generating a supercell.
 
 ## Cell Commands
