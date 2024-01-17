@@ -18,6 +18,12 @@ Usage: `MAX_VACANCIES <N>` where `<N>` = number of vacancies.
 
 Default: 16
 
+**MAXIMUM_VACANCY_INDEX** - _The maximum atom number that will be considered for generating a vacancy in VACANCY ALL mode._
+
+Usage: `MAX_VACANCY_INDEX <N>` where `<N>` = maximum atom number.
+
+Default: 16
+
 **MAX_ATOMS** - _The maximum number of atoms when making a supercell._
 
 Usage: `MAX_ATOMS <N>` where `<N>` = number of atoms.
