@@ -54,5 +54,21 @@ For all defect commands, see the relevant page [here](https://github.com/Frontie
 
 ## Routine Commands
 
+`ROUTINE <NAME> <list of arguments>` - runs the routine called `NAME` with the given arguments. For more information on Routines, see the relevant page.
+
 ## File Type Commands
+
+`XSF [UNITCELL|WORK|DUMP|<FILE>]` - converts the given file to `.xsf` format. _Adds the new file to the dump, but does not set it as the work cell._
+
+`CFG [UNITCELL|WORK|DUMP|<FILE>]` - converts the given file to `.cfg` format. _Adds the new file to the dump, but does not set it as the work cell._
+
+`CIF [UNITCELL|WORK|DUMP|<FILE>]` - converts the given file to `.cif` format. _Adds the new file to the dump, but does not set it as the work cell._
+
+`VASP <FILE>]` - converts the given file to VASP POSCAR format.
+
+`VASP IN <PATH>` - converts all files in the `<PATH>` directory to VASP POSCAR format.
+
+`LMP <FILE>]` - converts the given file to LAMMPS .lmp format.
+
+`LMP IN <PATH>` - converts all files in the `<PATH>` directory to LAMMPS .lmp format.
  
