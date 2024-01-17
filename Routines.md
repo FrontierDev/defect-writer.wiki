@@ -20,3 +20,8 @@ Listed below are a number of example routines.
 
 Makes a directory called 'CR-ALLOY-ALL'. From the current unit cell, create a supercell which is 2x2x2 unit cells in size. Substitute the centremost atom in the cell for an atom of Cr, then set the work cell to the new, substituted cell in the dump with `BACK 0`. In the new work cell, substitute all non-Cr atoms for Cr. Repeat this until all 1-, 2-, 3- and 4-atom configurations are obtained. Generate `.cif` files for all cells in the dump. Send all `.cif` and `.xsf` files that are in the dump to the new directory, `CR-ALLOY-ALL`. Generate LAMMPS `.lmp` files for all cells in the new directory, automatically placing them in their own subfolders.
 
+## ALLOY_VACANCIES
+
+![image](https://github.com/FrontierDev/defect-writer/assets/20729370/b8d3e743-5a51-416a-968e-25f530d23673)
+
+Makes a new directory specified by variable `$0` and sets the work cell to the file `$1`. From the work cell, create a supercell which is 2x2x2 cells in size. Generate all possible tungsten vacancies from this supercell, convert the `.xsf` files to `.cif` and send them to the directory specified by `$0`. Finally, convert all cells in `$0` to VASP POSCAR and place them in their own subfolders.
