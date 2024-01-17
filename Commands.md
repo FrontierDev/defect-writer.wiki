@@ -38,13 +38,13 @@ Defect Writer operates by executing a sequence of commands defined in the ``TASK
 
 `ORIENT [UNITCELL|WORK|<FILE>] <hklX> <hklY> <hklZ> <hkl'X> <hkl'Y> <hkl'Z>` - orients the selected lattice vector along the new, specified direction, _i.e.,_ `<hklX>` becomes `<hkl'X>` and so on. Do not include brackets in the arguments of this command. _Sets the current work cell and adds the new work cell to the dump._
 
-`VACUUM` [UNITCELL|WORK|<FILE>] [X|Y|Z] <D>]` - creates empty space along the given direction. The size of this empty space is `<D>`Å.
+`VACUUM [UNITCELL|WORK|<FILE>] [X|Y|Z] <D>]` - creates empty space along the given direction. The size of this empty space is `<D>`Å. _Sets the current work cell and adds the new work cell to the dump._
 
-`ROTATE`
+`ROTATE [UNITCELL|WORK|<FILE>] [X|Y|Z] <ANGLE>` - rotates the cell by `<ANGLE>` degrees around the given axis. _Sets the current work cell and adds the new work cell to the dump._
 
-`MIRROR`
+`MIRROR [UNITCELL|WORK|<FILE>] [X|Y|Z] <D>]` - mirrors the cell in the given plane and adds a space of `<D>`Å between the mirror images. _Sets the current work cell and adds the new work cell to the dump._ 
 
-`STACK`
+`STACK [SUBSTITUTED|DUMP|<FILE>] [X|Y|Z] <CELL_1> <CELL_2>` - stacks either the last two `SUBSTITUTED` cells, the last two cells in the `DUMP`, or the two defined cells. For both `SUBSTITUTED` and `DUMP` modes, omit the final two parameters. _Sets the current work cell and adds the new work cell to the dump._
 
 ## Defect Commands
 
