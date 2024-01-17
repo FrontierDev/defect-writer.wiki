@@ -25,3 +25,11 @@ Makes a directory called 'CR-ALLOY-ALL'. From the current unit cell, create a su
 ![image](https://github.com/FrontierDev/defect-writer/assets/20729370/b8d3e743-5a51-416a-968e-25f530d23673)
 
 Makes a new directory specified by variable `$0` and sets the work cell to the file `$1`. From the work cell, create a supercell which is 2x2x2 cells in size. Generate all possible tungsten vacancies from this supercell, convert the `.xsf` files to `.cif` and send them to the directory specified by `$0`. Finally, convert all cells in `$0` to VASP POSCAR and place them in their own subfolders.
+
+## GRAIN
+
+![image](https://github.com/FrontierDev/defect-writer/assets/20729370/cda5f797-7587-4b9b-b427-c617b503b804)
+
+Makes a new directory specified by variable `$0`. From the current work cell, generate a supercell which is approximately 8Å x 20Å x 8Å in size. Substitute `$4`% of all W atoms in this supercell for Cr. This substituted cell becomes the final cell in the dump, so go back 1 cell to return to the non-substituted supercell with `BACK 1`. Mirror this cell along the Y-axis, with no space between the mirror images. Stack the mirror image and the substituted cell together on the Y axis and automatically convert it to `.cfg` format. Finally, convert all cells in the dump to `.cif` format, send them to their own subfolders in `$0` and convert to VASP POSCAR.
+
+_Usage:_ `ROUTINE GRAIN 210-75pc 75`
