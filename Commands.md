@@ -50,6 +50,18 @@ Defect Writer operates by executing a sequence of commands defined in the ``TASK
 
 ## Defect Commands
 
+`SUBSTITUTE`
+
+`OIS`
+
+`TIS`
+
+`DUMBBELL`
+
+`VACANCY`
+
+`GRAIN`
+
 ## Routine Commands
 
 ## File Type Commands
