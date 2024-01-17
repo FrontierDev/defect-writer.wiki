@@ -32,4 +32,14 @@ Makes a new directory specified by variable `$0` and sets the work cell to the f
 
 Makes a new directory specified by variable `$0`. From the current work cell, generate a supercell which is approximately 8Å x 20Å x 8Å in size. Substitute `$4`% of all W atoms in this supercell for Cr. This substituted cell becomes the final cell in the dump, so go back 1 cell to return to the non-substituted supercell with `BACK 1`. Mirror this cell along the Y-axis, with no space between the mirror images. Stack the mirror image and the substituted cell together on the Y axis and automatically convert it to `.cfg` format. Finally, convert all cells in the dump to `.cif` format, send them to their own subfolders in `$0` and convert to VASP POSCAR.
 
-_Usage:_ `ROUTINE GRAIN 210-75pc 75`
+_Usage:_ `ROUTINE GRAIN directory 75`
+_Outcome: Creates an interface between a pure bcc-W lattice and a bcc-W lattice wherein 75% of the W atoms have been substituted for Cr._
+
+## SUPERCELL_SUB
+
+![image](https://github.com/FrontierDev/defect-writer/assets/20729370/ed218da4-bb72-4ef3-991d-96054f254cfe)
+
+Makes a new directory specified by variable `$0`, which is also the variable that will describe the lattice direction along which the cell's x-axis is defined. Create a supercell which is 5x5x5 unit cells in size. The step which would create a 10Å vacuum space has been commented out and will be ignored. Substitute `$1`% of W atoms in the supercell for Cr. Finally, convert all files in the dump to `.cif`, send to the directory `$0` and convert to VASP POSCAR format.
+
+_Usage: `ROUTINE SUPERCELL_SUB 110 35_`
+_Outcome: Orients the cell so that the x-axis points along the <110> direction and substitutes 35% of the W atoms in the cell for Cr. Sends all files to a folder called 110._
