@@ -7,3 +7,5 @@
 * Generate surfaces by including vacuum space to cells.
 
 Groups of commands can be combined to form a `ROUTINE`, enabling repeated procedures to be executed in series.
+
+The program stores most cells in an array referred to as the **dump**. Moving, clearing and modifying files in the dump is a key part of running the program.
