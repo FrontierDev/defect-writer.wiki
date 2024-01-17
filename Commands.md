@@ -54,7 +54,7 @@ For all defect commands, see the relevant page [here](https://github.com/Frontie
 
 ## Routine Commands
 
-`ROUTINE <NAME> <list of arguments>` - runs the routine called `NAME` with the given arguments. For more information on Routines, see the relevant page.
+`ROUTINE <NAME> <list of arguments>` - runs the routine called `NAME` with the given arguments. For more information on Routines, see the relevant page [here](https://github.com/FrontierDev/defect-writer/wiki/Routines).
 
 ## File Type Commands
 
