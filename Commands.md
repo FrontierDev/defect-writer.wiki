@@ -50,17 +50,7 @@ Defect Writer operates by executing a sequence of commands defined in the ``TASK
 
 ## Defect Commands
 
-`SUBSTITUTE`
-
-`OIS`
-
-`TIS`
-
-`DUMBBELL`
-
-`VACANCY`
-
-`GRAIN`
+For all defect commands, see the relevant page [here](https://github.com/FrontierDev/defect-writer/wiki/Defects).
 
 ## Routine Commands
 
