@@ -1,0 +1,14 @@
+Routines are a list of tasks that can be executed repeatedly, without the need for the main `TASKS` file to be cluttered with the same, repeated commands. Commands can be executed in a routine with their ordinary arguments set as variables, which are defined in list of arguments specified in the `ROUTINE` command in `TASKS`.
+
+**A simple example: creating a bcc tungsten unit cell and send it to its own directory.**
+
+In the routine file (let's call it `UNIT_CELL`), we make a new directory with `MKDIR`, create a unit cell with the `UNITCELL` command, then send it to the new directory with `SENDTO`. Ordinarily, we would specify the name of the directory manually, as well as the crystal parameters. However, in the `UNIT_CELL` routine file, we put:
+
+![image](https://github.com/FrontierDev/defect-writer/assets/20729370/99adca71-e2fb-4108-a999-27e209b958ab)
+
+`$0` will be the name of the directory, and `$1` `$2` `$3` will be the lattice parameters of the cell (although, in this case, `$2` and `$3` will be unused as the cell is of course cubic). Therefore, in our `TASKS` file, we can run this routine with the command:
+
+> ROUTINE UNIT_CELL bcc-W 3.165 3.165 3.165
+
+which will create our bcc tungsten cell with a lattice parameter of _a_ = 3.165 Å and send it to the directory 'bcc-W'. 
+
