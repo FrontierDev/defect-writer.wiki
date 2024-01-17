@@ -12,3 +12,23 @@ In the routine file (let's call it `UNIT_CELL`), we make a new directory with `M
 
 which will create our bcc tungsten cell with a lattice parameter of _a_ = 3.165 Å and send it to the directory 'bcc-W'. 
 
+Listed below are a number of example routines.
+
+## ALLOY
+
+![image](https://github.com/FrontierDev/defect-writer/assets/20729370/7860f001-0ebe-4851-99ef-761df7158a52)
+
+1. Makes a directory called 'CR-ALLOY-ALL'. 
+
+2. From the current unit cell, create a supercell which is 2x2x2 unit cells in size. 
+
+3. Substitute the centremost atom in the cell for an atom of Cr, then set the work cell to the new, substituted cell in the dump with `BACK 0`. 
+
+4. In the new work cell, substitute all non-Cr atoms for Cr. Repeat this until all 1-, 2-, 3- and 4-atom configurations are obtained.
+
+5. Generate `.cif` files for all cells in the dump.
+
+6. Send all `.cif` and `.xsf` files that are in the dump to the new directory, `CR-ALLOY-ALL`.
+
+7. Generate LAMMPS `.lmp` files for all cells in the new directory, automatically placing them in their own subfolders.
+
