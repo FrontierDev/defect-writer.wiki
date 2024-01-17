@@ -1,9 +1,9 @@
-# Substitution
+## Substitution
 
-# Octahedral Interstitial Site (OIS)
+## Octahedral Interstitial Site (OIS)
 
-# Tetrahedral Interstitial Site (TIS)
+## Tetrahedral Interstitial Site (TIS)
 
-# Dumbbell/Self-Interstitial
+## Dumbbell/Self-Interstitial
 
-# Vacancy
+## Vacancy
