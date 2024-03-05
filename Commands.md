@@ -12,6 +12,8 @@ Defect Writer operates by executing a sequence of commands defined in the ``TASK
 
 `MAX_ATOMS <N>` - sets the maximum size of the supercell when generating a supercell.
 
+`OVERWRITE [True|False]` - sets whether atomsk will overwrite existing files automatically or not. 
+
 ## Cell Commands
 
 `WORK <FILE>` - set the work cell to a given `<FILE>`, including directory relative to the directory that Defect Writer is run in and including file extension.
